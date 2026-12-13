@@ -1,7 +1,17 @@
 #include <stdio.h>
 
+void ThisIsTheMenu ();
+
 int main ()
 {
+    ThisIsTheMenu ();
+
+    return 0;
+}
+
+void ThisIsTheMenu ()
+{
+
     printf("========================================================\n\n");
     printf("\t\t\tPantryPal\n\n");
     printf("========================================================\n\n");
@@ -14,6 +24,4 @@ int main ()
     printf("6. Save Data\n");
     printf("0. Exit\n");
 
-    return 0;
 }
-
