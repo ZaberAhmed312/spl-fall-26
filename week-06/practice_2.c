@@ -1,0 +1,18 @@
+// WAP that will print the series -> 1, 3, 5, 7,... upto Nth term
+
+#include <stdio.h>
+
+int main ()
+{
+    int n;
+
+    printf("n: ");
+    scanf("%d", &n);
+
+    for(int i = 1; i <= n; i += 2)
+    {
+        printf("%d, ", i);
+    }
+
+    return 0;
+}
